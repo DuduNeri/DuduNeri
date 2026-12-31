@@ -23,7 +23,7 @@
 
 <br />
 
-## 👨‍💻 About
+## About
 
 - 🎓 Student of Internet Systems at **IFPI** – São Raimundo Nonato
 - 🚀 Full Stack Developer focused on **Node.js, TypeScript, NestJS and React**
